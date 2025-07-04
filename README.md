@@ -158,6 +158,8 @@ Under the `lib` directory, each solution folder contains SQL scripts that create
 * Triggers for automated embedding generation
 * Stored procedures for vector operations and embedding management
 
+For educational purpose we decided to split the "documents" table from the "documents_embeddings" to avoid an update of the row during asynchronous embedding when inserting a document for the first time. In PostgreSQL an update is a delete followed by an insert, so, we want to avoid generating dead rows.
+
 You can run the script that create the resources for all 5 scenarios along with installing the required extensions:
 `./home/ec2-user/init-db.sh`
 
