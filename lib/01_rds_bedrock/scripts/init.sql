@@ -28,7 +28,7 @@ DECLARE
 BEGIN
     -- Call Bedrock to generate embedding
     EXECUTE $embed$ SELECT aws_bedrock.invoke_model_get_embeddings(
-        model_id      := 'amazon.titan-embed-text-v1',
+        model_id      := 'amazon.titan-embed-text-v2:0',
         content_type  := 'application/json',
         json_key      := 'embedding',
         model_input   := json_build_object('inputText', $1)::text)$embed$

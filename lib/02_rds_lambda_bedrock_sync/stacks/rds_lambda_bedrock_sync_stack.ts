@@ -44,7 +44,7 @@ export class RdsLambdaBedrockSyncStack extends cdk.Stack {
         actions: [
           'bedrock:InvokeModel',
         ],
-        resources: [`arn:aws:bedrock:${this.region}::foundation-model/amazon.titan-embed-text-v1`],
+        resources: [`arn:aws:bedrock:${this.region}::foundation-model/amazon.titan-embed-text-v2:0`],
       })
     );
   }

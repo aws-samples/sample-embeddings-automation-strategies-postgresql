@@ -129,7 +129,7 @@ export class EmbeddingStrategiesPostgresqlStack extends cdk.Stack {
       actions: [
         'bedrock:InvokeModel',
       ],
-      resources: [`arn:aws:bedrock:${this.region}::foundation-model/amazon.titan-embed-text-v1`],
+      resources: [`arn:aws:bedrock:${this.region}::foundation-model/amazon.titan-embed-text-v2:0`],
     }))
 
     const rdsLambdaRole = new iam.Role(this, 'RDSLambdaInvokeRole', {

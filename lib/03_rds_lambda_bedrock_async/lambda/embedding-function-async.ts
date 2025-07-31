@@ -20,7 +20,7 @@ async function generateEmbedding(text: string): Promise<number[]> {
   console.log('Generating embedding for text length:', text.length);
   
   const command = new InvokeModelCommand({
-    modelId: 'amazon.titan-embed-text-v1',
+    modelId: 'amazon.titan-embed-text-v2:0',
     contentType: 'application/json',
     accept: 'application/json',
     body: JSON.stringify({
