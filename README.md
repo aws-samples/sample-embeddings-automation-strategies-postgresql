@@ -39,20 +39,22 @@ The infrastructure includes proper IAM roles, VPC and communications between ser
 ## Table of Contents 📑
 - [Overview](#overview) 🌟
 - [Prerequisites](#prerequisites) ⚙️
-  - [Node.js](#nodejs-v22x-or-later) 💚
-  - [npm](#npm-v10x-or-later) 📦
+  - [Node.js (v22.x or later)](#nodejs-v22x-or-later) 💚
+  - [npm (v10.x or later)](#npm-v10x-or-later) 📦
   - [AWS CDK](#aws-cdk) ☁️
   - [TypeScript](#typescript) 📘
 - [Project Setup](#project-setup) 🛠️
   - [Clone the repository](#clone-the-repository) 📋
   - [List available commands](#list-available-commands) 💻
   - [Install project dependencies](#install-project-dependencies) 📥
-  - [Bootstrap CDK](#bootstrap-cdk-in-your-aws-account-if-not-already-done) 🔧
+  - [Bootstrap CDK in your AWS account (if not already done)](#bootstrap-cdk-in-your-aws-account-if-not-already-done) 🔧
   - [Deploy the stack](#deploy-the-stack) 🚀
 - [Database Connection](#database-connection) 🗄️
+- [Run the scenarios provided](#run-the-scenarios-provided) 🎯
 - [Security](#security) 🔒
 - [Contributing](#contributing) 👥
 - [Clean Up](#clean-up) 🧹
+- [License](#license) 📄
 
 
 
